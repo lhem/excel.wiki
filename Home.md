@@ -1,1 +1,1 @@
-This wiki contains supplementary MS Office reference material targeted at developers of Windows desktop edition. The purpose is to provide context for some fetures that are omitted from standard docs.
+This wiki contains supplementary MS Office reference material targeted at developers of Windows desktop edition. The purpose is to provide context for some useful features of the application that are omitted from standard docs.

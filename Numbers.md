@@ -1,5 +1,3 @@
-# Numbers
-
 Cells may contain decimal numbers with up to fifteen significant digits and a signed exponent up to three digits. All values are stored in double precision format which requires up to seventeen significant digits to specify uniquely. Numbers may be truncated to fifteen digits in formula results, additional parentheses can be inserted to change default precedence and precision. For example `=(PI()-3.14159265358979)` returns `7*2^-51 (3.1E-15)` but without parentheses the result is zero. 
 
 The largest positive number that can be returned from a formula is equal to `2^1023*(2-2^-52)`, although numeric entries are restricted to be less than `10^308` when entered as a value. The smallest positive number is `2^-1022`, values lower than this minimum underflow to zero. 

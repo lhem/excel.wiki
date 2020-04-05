@@ -1,5 +1,3 @@
-# Operators
-
 Operators are fundamental building blocks of formulas and may be applied to one or more formula inputs. Operators fall into the following types grouped by precedence in descending reading order (left to right then top to bottom):
 
 | type | operator |

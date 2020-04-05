@@ -1,5 +1,3 @@
-# Commands
-
 In addition to cells, formulas may be entered as inputs to a number of dialogs. The following table lists some of the dialogs that support variable type inputs:
 
 | Dialog | Type | Option |
