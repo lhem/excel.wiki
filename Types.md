@@ -7,8 +7,8 @@ Numbers, text, boolean and error values are supported as cell values and formula
 |bool    |4    | true or false|
 |ref     |8    | rectangular, multi-area or external reference |
 |error   |16   | any error value |
-|array   |64   | array of up to 2^20 rows or columns containing any value types |
 |flow    |32   | macrosheet execution control (deprecated) | 
+|array   |64   | array of up to 2^20 rows or columns containing any value types |
 |missing |128  | missing argument |
 |nil     |256  | blank cell |
 |sref    |512  | single area reference |
