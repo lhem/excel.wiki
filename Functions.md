@@ -4,4 +4,4 @@ The evaluate formula tool breaks down the evaluation of a formula into calculati
 
 For example the arguments of `XLOOKUP` are shown in the function wizard as: `any, reference, reference, any, number, number`. Stepping through formula evaluation with parenthesised arrays and references eg `({1})` and `(A1)` shows the argument or result types that are array or references. Formatting **arrays** in bold and *references* in italics:
 
-**_XLOOKUP_**( lookup_value , **_lookup_array_** , **_return_array_** , **[if_not_found]** , [match_mode] , [search_mode] )
+**_XLOOKUP_**( lookup_value , **_lookup_array_** , **_return_array_** , **_[if_not_found]_** , [match_mode] , [search_mode] )
