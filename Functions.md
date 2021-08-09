@@ -2,6 +2,6 @@ Functions can refer to built-in functions or custom functions (vba, xlm, xll, au
 
 The evaluate formula tool breaks down the evaluation of a formula into calculation steps. Prior to evaluating the result, any arguments that require value conversion are underlined. If references are entered as inputs, only those arguments that are not reference types are converted to values when stepping through. 
 
-For example the arguments of `XLOOKUP` are shown in the function wizard as: `any, reference, reference, any, number, number`. Stepping through formula evaluation with parenthesised arrays and references eg `({1})` and `(A1)` shows the argument or result types that are array or references. Formatting **arrays** in bold and *references* in italics:
+For example the arguments of `XLOOKUP` are shown in the function wizard as: `any, reference, reference, any, number, number`. Using the insert function wizard with {1} as inputs and then Stepping through formula evaluation with parenthesised references eg `(A1)` shows the argument or result that are array or reference types. Formatting **arrays** in bold and *references* in italics:
 
 **_XLOOKUP_**( lookup_value , **_lookup_array_** , **_return_array_** , **_[if_not_found]_** , [match_mode] , [search_mode] )
